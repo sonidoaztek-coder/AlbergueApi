@@ -280,3 +280,5 @@ C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\
 C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\AlbergueApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
 C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\AlbergueApi\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
 C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\AlbergueApi\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\AlbergueApi\bin\Debug\net9.0\nuget.config
+C:\Users\ServidorCecadro\Desktop\Programacion full 2026\ASP.NET api\AlbergueApi\AlbergueApi\obj\Debug\net9.0\AlbergueApi.sourcelink.json

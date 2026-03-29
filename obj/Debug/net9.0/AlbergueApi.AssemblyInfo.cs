@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AlbergueApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+90f862a287129f07dcf079d599a0db3c5f51ae71")]
 [assembly: System.Reflection.AssemblyProductAttribute("AlbergueApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AlbergueApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
