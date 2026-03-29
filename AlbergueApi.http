@@ -1,0 +1,6 @@
+@AlbergueApi_HostAddress = http://localhost:5280
+
+GET {{AlbergueApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

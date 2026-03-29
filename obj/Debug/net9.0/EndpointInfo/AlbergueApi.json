@@ -1,0 +1,264 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "AlbergueApi",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/ListarApi": {
+      "get": {
+        "tags": [
+          "ListarApi"
+        ],
+        "operationId": "sp_ListaApiResult",
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_ListaApiResult"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_ListaApiResult"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_ListaApiResult"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ListaSimple": {
+      "get": {
+        "tags": [
+          "ListaSimple"
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_UsuariosListaSimpleResult"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_UsuariosListaSimpleResult"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/sp_UsuariosListaSimpleResult"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "sp_ListaApiResult": {
+        "type": "object",
+        "properties": {
+          "estatus": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "folio": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "sexo": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "edad": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "maxLength": 152,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "foliofamiliar": {
+            "maxLength": 116,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "sede": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "deriva": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "paisOrigen": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "sp_UsuariosListaSimpleResult": {
+        "type": "object",
+        "properties": {
+          "idEstatus": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idUsuario": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idBeca": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idSede": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idDeriva": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "idTipoFolioFamiliar": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "numFamiliar": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "estatus": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "folio": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "edad": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "nombre": {
+            "maxLength": 152,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "diasAut": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "fechalimite": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "fechaBecaUltima": {
+            "type": "string",
+            "format": "date",
+            "nullable": true
+          },
+          "parentesco": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "foliofamiliar": {
+            "maxLength": 116,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "sede": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "beca": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "deriva": {
+            "maxLength": 50,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          },
+          "paisOrigen": {
+            "maxLength": 100,
+            "minLength": 0,
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}
